@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "version": "8.0.1",
+  "release": "releases/8.0.1",
+  "notes_es": "Canal estable activado. Primera actualización incremental: versionado y confirmación del canal.",
+  "notes_en": "Stable channel activated. First incremental update: versioning and channel confirmation.",
+  "files": [
+    {
+      "path": "NightShift.exe",
+      "size": 88576,
+      "sha256": "9f77c5a310757de63fb402ca8c844f0164e9c978fbb1dd9deff3a156aab3ce48"
+    },
+    {
+      "path": "app/app.js",
+      "size": 49553,
+      "sha256": "f71a3645a140eda07605b80bb61f895bac1d9714692b7955ec03dd785e26edc5"
+    },
+    {
+      "path": "app/i18n.js",
+      "size": 18674,
+      "sha256": "4a9da339dca1b89fb7b6122a28843ddbb4d1326aac4d52752ede3ec92aa49ac3"
+    },
+    {
+      "path": "app/index.html",
+      "size": 2013,
+      "sha256": "7b9ea4c40a4f96a6ee43fd01fefa4b2bc44aee395124664cba5ba42262c7b6c1"
+    },
+    {
+      "path": "app/style.css",
+      "size": 17883,
+      "sha256": "de0db6b64e33362efb153d093d0da2a2424c3cf7ce5894da1383f57479a7323a"
+    },
+    {
+      "path": "app/version.js",
+      "size": 88,
+      "sha256": "53bf23937144cca53b1043f84aabe6f028892531bc208eb78acfdf2d801f4a5a"
+    }
+  ]
+}
